@@ -1,0 +1,30 @@
+{
+  "app": {
+    "name": "LocalDrop",
+    "tagline": "Share locally. Connect instantly."
+  },
+  "language": "Idioma",
+  "status": {
+    "disconnected": "Desconectado",
+    "connecting": "Conectando...",
+    "connected": "Conectado",
+    "error": "Erro de conexão"
+  },
+  "form": {
+    "name": "Nome do dispositivo",
+    "deviceType": "Tipo de dispositivo",
+    "connect": "Conectar",
+    "disconnect": "Desconectar"
+  },
+  "deviceTypes": {
+    "desktop": "Computador",
+    "mobile": "Celular",
+    "tablet": "Tablet",
+    "unknown": "Outro"
+  },
+  "peers": {
+    "title": "Dispositivos na rede",
+    "empty": "Conecte-se para ver os dispositivos da rede.",
+    "you": "Você"
+  }
+}
