@@ -94,10 +94,7 @@ export async function buildApp(options: BuildAppOptions = {}): Promise<FastifyIn
           return;
         }
         try {
-          const peer = presence.add(
-            { name: message.name, deviceType: message.deviceType },
-            now(),
-          );
+          const peer = presence.add({ name: message.name, deviceType: message.deviceType }, now());
           peerId = peer.id;
           sockets.set(peer.id, socket);
           send(socket, { type: 'welcome', selfId: peer.id, peers: presence.list() });

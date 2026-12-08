@@ -25,9 +25,7 @@ describe('PresenceRegistry', () => {
     const registry = new PresenceRegistry(1);
     registry.add({ name: 'A', deviceType: 'desktop' }, 0);
 
-    expect(() => registry.add({ name: 'B', deviceType: 'desktop' }, 0)).toThrow(
-      PresenceFullError,
-    );
+    expect(() => registry.add({ name: 'B', deviceType: 'desktop' }, 0)).toThrow(PresenceFullError);
   });
 
   it('reports only peers whose heartbeat is older than the timeout', () => {
